@@ -1,0 +1,321 @@
+style.css
+
+
+
+* {
+box-sizing: border-box;
+}
+
+
+h1 {
+ 	color: palevioletred;
+  text-align: center;
+  word-wrap: break-word;
+}
+
+
+h2 {
+	color: hotpink;
+ 	margin: 30px;
+ 	word-wrap: break-word;
+  text-align: center;
+}
+
+
+h3 {
+	color: pink;
+ 	font-family: "Helvetica", sans-serif; 
+  word-wrap: break-word;
+}
+
+
+h4 {
+	color: pink;
+	text-align: center;
+	word-wrap: break-word;
+  font-size: 20px;
+}
+
+
+
+
+
+.cadre2 {
+  border: 2px solid deeppink;
+  padding: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.accordion {
+  color: hotpink;
+  font-family: "Helvetica", sans-serif;
+  margin: 0;
+  padding: 10px;
+  text-align: center;
+  font-size: 30px;
+}
+
+.panel {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+  background-color: #ffe6f0;
+  padding: 0 10px;
+}
+
+
+
+
+
+
+/* pour afficher les trucs pour me contexter (num tel) */
+
+.list-inline {
+  display: flex;
+  justify-content: center; /* centre horizontalement */
+  gap: 80px; /* espace entre les icônes */
+  padding: 0;
+  margin: 30px 0;
+  list-style: none; 
+ }
+
+
+.list-inline i {
+font-size: 50px;
+color:palevioletred;
+justify-content: center;
+gap: 40px;
+}
+
+
+
+
+/* Bas de la page en fond rose */
+
+.footer {
+background-color: lightpink; 
+padding: 10px 10px;
+margin-top: 0;
+}
+
+
+
+.buttons {
+  margin: 20px;
+}
+
+  .navbar {
+    display: flex;
+    justify-content: center; /* centre les boutons horizontalement */
+    gap: 20px;               /* espace entre les boutons */
+    background-color: pink;  /* couleur de fond de la barre */
+    padding: 15px;           /* espace autour de la barre */
+  }
+
+  .navbar a {
+    text-decoration: none;   /* supprime le souligné */
+    color: black;            /* texte noir */
+    font-weight: bold;       /* texte gras */
+    background-color: #fff;  /* couleur des boutons */
+    padding: 15px 30px;      /* taille des boutons */
+    font-size: 20px;         /* texte plus grand */
+    border: none;            /* pas de bordure */
+    border-radius: 5px;      /* coins arrondis */
+    cursor: pointer;         /* curseur pointer */
+    transition: 0.3s;        /* effet smooth au hover */
+  }
+
+  .navbar a:hover {
+    background-color: #ffb6c1; /* couleur au survol */
+    color: black;               /* on garde le texte noir */
+  }
+
+
+.header img {
+width: 50%;
+height: auto;
+display: block;
+margin: 0 auto;
+}
+
+.header h1 {
+position: absolute;
+top: 80px;
+width: 100%;
+text-align: center;
+color: white;
+  }
+
+
+
+
+/* pour gérer la taille des images de bouffe*/
+
+.food {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+
+
+/* pour la page de presentation avec apply lille roubaix*/
+
+
+.card {
+  position: relative;
+  width: 150px;
+  margin: 10px;
+}
+
+.ville {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;  
+}
+
+
+.btn {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 8px 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.btn:hover {
+  background-color: hotpink;
+}
+
+
+
+
+
+.menu-content {
+  display: none;
+  margin-top: 20px;
+}
+
+.recipe {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin: 40px auto;
+  max-width: 800px;
+}
+
+
+
+.recipe-text {
+  max-width: 500px;
+}
+
+
+
+
+/* pour la page login*/
+
+
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  gap: 200px;
+  margin: 25px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.login-container input {
+  display: block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid lightgray;
+}
+
+.login-container button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  background: black;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.login-container form {
+  flex: 1;
+  max-width: 300px;
+  text-align: center;
+}
+
+
+
+
+
+
+#user-info {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-weight: bold;
+}
+
+#logout-btn {
+  position: absolute;
+  top: 50px;
+  right: 20px;
+  padding: 6px 12px;
+  border: none;
+  background: crimson;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#logout-btn:hover {
+  background: hotpink;
+}
+
+#user-info, #logout-btn {
+  position: absolute;
+  right: 20px;
+}
+
+#user-info {
+  top: 20px;
+}
+
+#logout-btn {
+  top: 50px;
+}
+
+
+
+
+<script>
+function showForm() {
+  const iframe = document.getElementById("typeform-frame");
+  iframe.src = "https://form.typeform.com/to/GpofhAi3"; // ton formulaire unique
+  iframe.style.display = "block"; // on rend l'iframe visible
+  iframe.scrollIntoView({ behavior: 'smooth' }); // scroll vers le formulaire
+}
+</script>

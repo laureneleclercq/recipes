@@ -1,0 +1,198 @@
+
+
+<html>
+
+	<head>
+		<title> Easy cooking recipes </title>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+
+	<body>
+
+
+			<img src="images/cooking.png" class="cooking-img" alt="Laurene Leclercq">
+				
+		<div class="navbar">
+ 		 <a href="index.html">Home</a>
+ 		 <a href="starter.html">Starter</a>
+ 		 <a href="dish.html">Dish</a>
+ 		 <a href="dessert.html">Dessert</a>
+ 		 <a href="login.html">Login</a>
+		</div>
+
+
+
+<div id="user-info"></div>
+<button id="logout-btn" onclick="logout()">Logout</button>
+
+<script>
+// afficher utilisateur
+const user = localStorage.getItem("userName");
+
+if (user) {
+  document.getElementById("user-info").innerText = "You are logged in, " + user;
+} else {
+  document.getElementById("logout-btn").style.display = "none";
+}
+
+// fonction logout
+function logout() {
+  localStorage.removeItem("userName");
+  window.location.href = "login.html";
+}
+</script>
+
+
+
+
+<br>
+<br>
+		
+		<h1>My Recipe Website</h1>
+
+				<h2>
+				Welcome to Easy Cooking Recipes! <br>
+				Discover simple, quick, and delicious recipes that anyone can make at home.<br>
+				Whether you're a beginner or just looking for easy meal ideas, this site is here to inspire you every day.
+				</h2>
+
+<br>
+
+		<h1>
+		Easy cooking recipes !!
+		</h1>
+
+<br>
+<br>
+
+				<div class="cadre2">
+						<h3 class="accordion">
+						About
+						</h3 class="accordion">
+							<div class="panel">
+								<h4>
+								I created this website to share my passion for cooking and make recipes accessible to everyone.
+								Cooking should be fun, easy, and enjoyable!
+								</h4>
+					
+							</div class="panel">
+				</div class="cadre2">
+
+
+<br>
+<br>
+
+
+
+<br>
+<br>
+				<div class="cadre2">
+						<h3 class="accordion">
+						Apply For Cooking Courses
+						</h3 class="accordion">
+							<div class="panel">
+								<h4>
+								
+
+
+								<div class="card">
+ 										<img src="images/lille.jpg" class="ville">
+  									<button class="btn" onclick="showForm()">Apply now in Lille</button>
+								</div>
+<br>
+<br>
+								<div class="card">
+  									<img src="images/roubaix.jpg" class="ville">
+  									<button class="btn" onclick="showForm()">Apply now in Roubaix</button>
+								</div>
+
+<iframe id="typeform-frame" 
+        src="" 
+        width="600" 
+        height="400" 
+        frameborder="0" 
+        style="border-radius:10px;">
+</iframe>
+							</div class="panel">
+				</div class="cadre2">
+
+
+<br>
+<br>
+
+
+<script>
+function showForm() {
+  const iframe = document.getElementById("typeform-frame");
+  iframe.src = "https://form.typeform.com/to/GpofhAi3"; // ton formulaire unique
+  iframe.style.display = "block"; // on rend l'iframe visible
+  iframe.scrollIntoView({ behavior: 'smooth' }); // scroll vers le formulaire
+}
+</script>
+
+
+<br>
+	<div class="footer">
+				<h1>
+				If you have any questions or suggestions, feel free to contact me!
+				</h1>
+
+					<ul class="list-inline">
+					  <li>
+					    <a href="mailto:laurene.leclercq@ieseg.fr">
+					      <i class="fa-solid fa-envelope"></i>
+					    </a>
+					  </li>
+
+					  <li>
+					    <a href="tel:+33764180510">
+					      <i class="fa-solid fa-phone"></i>
+					    </a>
+					  </li>
+					</ul>
+
+	</div>
+
+
+
+	<script>
+	  const accordions = document.querySelectorAll(".accordion");
+
+	  accordions.forEach(acc => {
+	    acc.addEventListener("click", () => {
+	      const panel = acc.nextElementSibling;
+
+	      if (panel.style.maxHeight) {
+	        panel.style.maxHeight = null;
+	      } else {
+	        panel.style.maxHeight = panel.scrollHeight + "px";
+	      }
+	    });
+	  });
+	</script>
+
+
+
+
+
+
+
+
+	<script>
+	function toggleMenu(id) {
+	  const menu = document.getElementById(id);
+	  if (menu.style.display === "block") {
+	    menu.style.display = "none";
+	  } else {
+	    menu.style.display = "block";
+	  }
+	}
+	</script>
+
+
+</body>
+
+</html>
+
+

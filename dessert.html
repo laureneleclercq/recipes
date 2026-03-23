@@ -1,0 +1,188 @@
+
+<head>
+	<title> Dish 😋 </title>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+	<link rel="stylesheet" href="css/style.css">
+</head>
+
+
+<body>
+
+	<div class="navbar">
+	  <a href="index.html">Home</a>
+	  <a href="starter.html">Starter</a>
+	  <a href="dish.html">Dish</a>
+	  <a href="dessert.html">Dessert</a>
+    <a href="login.html">Login</a>
+	</div>
+
+  
+
+  <div id="user-info"></div>
+<button id="logout-btn" onclick="logout()">Logout</button>
+
+<script>
+// afficher utilisateur
+const user = localStorage.getItem("userName");
+
+if (user) {
+  document.getElementById("user-info").innerText = "You are logged in, " + user;
+} else {
+  document.getElementById("logout-btn").style.display = "none";
+}
+
+// fonction logout
+function logout() {
+  localStorage.removeItem("userName");
+  window.location.href = "login.html";
+}
+</script>
+
+
+
+
+
+	<div class="header">
+	  <img src="images/cooking.png" alt="header">
+	</div>
+
+
+
+
+  <!-- recette -->
+
+
+
+  <div class="recipe">
+    <img src="images/chocolate-mousse.jpg" class="food">
+    <div>
+      <h3>Chocolate mousse</h3>
+      <p><strong>Preparation time:</strong> 10 min</p>
+
+      <p><strong>Ingredients:</strong></p>
+      <ul>
+        <li>100g Chocolate</li>
+        <li>2 Eggs</li>
+      </ul>
+      <p><strong>Preparation:</strong></p>
+      <p>Melt chocolate, whisk egg whites, fold together, chill 1 hour.</p>
+    </div>
+  </div>
+
+
+
+  <div class="recipe">
+    <img src="images/cookies.jpeg" class="food">
+    <div>
+      <h3>Cookies</h3>
+      <p><strong>Preparation time:</strong> 15 min</p>
+
+      <p><strong>Ingredients:</strong></p>
+      <ul>
+        <li>100g Flour</li>
+        <li>50g Sugar</li>
+        <li>50g Chocolate chips</li>
+      </ul>
+
+      <p><strong>Preparation:</strong></p>
+      <p>Mix ingredients, shape cookies, bake at 180°C for 10 min.</p>
+    </div>
+  </div>
+
+ 
+ <div class="recipe">
+   <img src="images/chocolate-cake.jpg" class="food">
+   <div>
+     <h3> Chocolate cake </h3>
+     <p><strong>Preparation time:</strong> 20 min</p>
+
+     <p><strong>Ingredients:</strong></p>
+     <ul>
+       <li>100g Chocolate</li>
+       <li>2 Eggs</li>
+       <li>50g Butter</li>
+     </ul>
+
+     <p><strong>Preparation:</strong></p>
+     <p>Melt chocolate with butter, add eggs and mix, bake at 180°C for 20 min.</p>
+   </div>
+ </div>
+
+
+ <div class="recipe">
+   <img src="images/apple-tart.jpg" class="food">
+   <div>
+     <h3> Apple tart </h3>
+     <p><strong>Preparation time:</strong> 30 min</p>
+
+     <p><strong>Ingredients:</strong></p>
+     <ul>
+       <li>2 Apples</li>
+       <li>1 sheet Puff pastry</li>
+     </ul>
+
+     <p><strong>Preparation:</strong></p>
+     <p>Slice apples, place on pastry, bake at 180°C for 30 min.</p>
+   </div>
+ </div>
+
+
+ <div class="recipe">
+   <img src="images/tiramisu.jpg" class="food">
+   <div>
+     <h3> Tiramisu </h3>
+     <p><strong>Preparation time:</strong> 15 min + chilling</p>
+
+     <p><strong>Ingredients:</strong></p>
+     <ul>
+       <li>100ml Coffee</li>
+       <li>100g Mascarpone</li>
+       <li>50g Ladyfingers</li>
+     </ul>
+
+     <p><strong>Preparation:</strong></p>
+     <p>Dip biscuits in coffee, layer with mascarpone, chill 1 hour.</p>
+   </div>
+ </div>
+
+</div>
+
+
+
+<script>
+function toggleMenu(id) {
+  const menu = document.getElementById(id);
+  if (menu.style.display === "block") {
+    menu.style.display = "none";
+  } else {
+    menu.style.display = "block";
+  }
+}
+</script>
+
+
+
+<br>
+  <div class="footer">
+        <h1>
+        If you have any questions or suggestions, feel free to contact me!
+        </h1>
+
+          <ul class="list-inline">
+            <li>
+              <a href="mailto:laurene.leclercq@ieseg.fr">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+            </li>
+
+            <li>
+              <a href="tel:+33764180510">
+                <i class="fa-solid fa-phone"></i>
+              </a>
+            </li>
+          </ul>
+
+  </div>
+  
+
+</body>

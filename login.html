@@ -1,0 +1,116 @@
+
+<html>
+
+
+
+		<head>
+			<title> Dish 😋 </title>
+			<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+			<link rel="stylesheet" href="css/style.css">
+		</head>
+
+
+	<body>
+
+		<div class="navbar">
+	 	 <a href="index.html">Home</a>
+	 	 <a href="starter.html">Starter</a>
+		 <a href="dish.html">Dish</a>
+		 <a href="dessert.html">Dessert</a>
+		 <a href="login.html">Login</a>
+   
+		</div>
+
+
+		<div class="header">
+	 	 <img src="images/cooking.png" alt="header">
+		</div>
+
+
+
+<div class="login-container">
+
+<form>
+  <h2>Login</h2>
+  <input type="email" id="login-email" placeholder="Email" required>
+  <input type="password" id="login-password" placeholder="Password" required>
+  <button onclick="login()">Login</button>
+</form>
+
+<form>
+  <h2>Sign Up</h2>
+  <input type="text" id="signup-firstname" placeholder="First Name" required>
+  <input type="text" id="signup-lastname" placeholder="Last Name" required>
+  <input type="email" id="signup-email" placeholder="Email" required>
+  <input type="password" id="signup-password" placeholder="Password" required>
+  <button onclick="signup()">Sign Up</button>
+</form>
+
+
+</div>
+
+<div id="user-info"></div>
+<button id="logout-btn" onclick="logout()">Logout</button>
+
+<script>
+// Afficher utilisateur déjà connecté
+const user = localStorage.getItem("userName");
+if (user) {
+  document.getElementById("user-info").innerText = "You are logged in, " + user;
+} else {
+  document.getElementById("logout-btn").style.display = "none";
+}
+
+// Logout
+function logout() {
+  localStorage.removeItem("userName");
+  window.location.href = "login.html";
+}
+
+// Sign Up
+function signup() {
+  const firstName = document.getElementById("signup-firstname").value.trim();
+  const lastName = document.getElementById("signup-lastname").value.trim();
+  const email = document.getElementById("signup-email").value.trim();
+  const password = document.getElementById("signup-password").value;
+
+  if (!firstName || !lastName || !email || !password) {
+    alert("Please fill in all fields.");
+    return;
+  }
+
+  const users = JSON.parse(localStorage.getItem("users") || "{}");
+  if (users[email]) {
+    alert("This email is already registered. Please login.");
+    return;
+  }
+
+  users[email] = { firstName, lastName, password };
+  localStorage.setItem("users", JSON.stringify(users));
+  alert("Account created! You can now login.");
+}
+
+// Login
+function login() {
+  const email = document.getElementById("login-email").value.trim();
+  const password = document.getElementById("login-password").value;
+
+  const users = JSON.parse(localStorage.getItem("users") || "{}");
+  if (users[email] && users[email].password === password) {
+    localStorage.setItem("userName", users[email].firstName + " " + users[email].lastName);
+    window.location.href = "index.html";
+  } else {
+    alert("Incorrect email or password.");
+  }
+}
+
+
+
+
+</script>
+
+
+
+	</body>
+
+</html>

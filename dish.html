@@ -1,0 +1,187 @@
+
+<head>
+	<title> Dish 😋 </title>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+	<link rel="stylesheet" href="css/style.css">
+</head>
+
+
+<body>
+
+	<div class="navbar">
+	  <a href="index.html">Home</a>
+	  <a href="starter.html">Starter</a>
+	  <a href="dish.html">Dish</a>
+	  <a href="dessert.html">Dessert</a>
+    <a href="login.html">Login</a>
+	</div>
+
+
+
+<div id="user-info"></div>
+<button id="logout-btn" onclick="logout()">Logout</button>
+
+<script>
+// afficher utilisateur
+const user = localStorage.getItem("userName");
+
+if (user) {
+  document.getElementById("user-info").innerText = "You are logged in, " + user;
+} else {
+  document.getElementById("logout-btn").style.display = "none";
+}
+
+// fonction logout
+function logout() {
+  localStorage.removeItem("userName");
+  window.location.href = "login.html";
+}
+</script>
+
+
+
+
+	<div class="header">
+	  <img src="images/cooking.png" alt="header">
+	</div>
+
+
+
+
+  <!-- recette -->
+
+
+
+  <div class="recipe">
+    <img src="images/pasta-with-tomato-sauce.jpeg" class="food">
+    <div>
+      <h3>Pasta with tomato sauce</h3>
+      <p><strong>Preparation time:</strong> 15 min</p>
+
+      <p><strong>Ingredients:</strong></p>
+      <ul>
+        <li>200g Pasta</li>
+        <li>100ml Tomato sauce</li>
+      </ul>
+      <p><strong>Preparation:</strong></p>
+      <p>Cook pasta, heat tomato sauce, mix together.</p>
+    </div>
+  </div>
+
+
+
+  <div class="recipe">
+    <img src="images/rice-dish-with-chicken.jpg" class="food">
+    <div>
+      <h3>Rice dish with chicken</h3>
+      <p><strong>Preparation time:</strong> 20 min</p>
+
+      <p><strong>Ingredients:</strong></p>
+      <ul>
+        <li>150g Rice</li>
+        <li>100g Chicken breast</li>
+      </ul>
+
+      <p><strong>Preparation:</strong></p>
+      <p>Cook rice, grill chicken, serve together.</p>
+    </div>
+  </div>
+
+ 
+ <div class="recipe">
+   <img src="images/caesar-salad.jpg" class="food">
+   <div>
+     <h3> Caesar salad </h3>
+     <p><strong>Preparation time:</strong> 10 min</p>
+
+     <p><strong>Ingredients:</strong></p>
+     <ul>
+       <li>Lettuce</li>
+       <li>100g Grilled chicken</li>
+       <li>20g Parmesan</li>
+     </ul>
+
+     <p><strong>Preparation:</strong></p>
+     <p>Chop lettuce, add chicken and parmesan, toss with dressing.</p>
+   </div>
+ </div>
+
+
+ <div class="recipe">
+   <img src="images/lasagna.jpg" class="food">
+   <div>
+     <h3> Lasagna </h3>
+     <p><strong>Preparation time:</strong> 30 min</p>
+
+     <p><strong>Ingredients:</strong></p>
+     <ul>
+       <li>4 Pasta sheets</li>
+       <li>100g Minced meat</li>
+       <li>50g Cheese</li>
+     </ul>
+
+     <p><strong>Preparation:</strong></p>
+     <p>Layer pasta, meat, and cheese, bake at 180°C for 25–30 min.</p>
+   </div>
+ </div>
+
+
+ <div class="recipe">
+   <img src="images/tomato-tart.jpg" class="food">
+   <div>
+     <h3> Tomato tart </h3>
+     <p><strong>Preparation time:</strong> 25 min</p>
+
+     <p><strong>Ingredients:</strong></p>
+     <ul>
+       <li>1 sheet Puff pastry</li>
+       <li>2 Tomatoes</li>
+       <li>1 tsp Mustard</li>
+     </ul>
+
+     <p><strong>Preparation:</strong></p>
+     <p>Spread mustard on pastry, add sliced tomatoes, bake at 180°C for 25 minutes.</p>
+   </div>
+ </div>
+
+</div>
+
+
+
+<script>
+function toggleMenu(id) {
+  const menu = document.getElementById(id);
+  if (menu.style.display === "block") {
+    menu.style.display = "none";
+  } else {
+    menu.style.display = "block";
+  }
+}
+</script>
+
+
+
+<br>
+  <div class="footer">
+        <h1>
+        If you have any questions or suggestions, feel free to contact me!
+        </h1>
+
+          <ul class="list-inline">
+            <li>
+              <a href="mailto:laurene.leclercq@ieseg.fr">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+            </li>
+
+            <li>
+              <a href="tel:+33764180510">
+                <i class="fa-solid fa-phone"></i>
+              </a>
+            </li>
+          </ul>
+
+  </div>
+  
+
+</body>
